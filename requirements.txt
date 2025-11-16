@@ -1,0 +1,8 @@
+streamlit>=1.20
+google-generativeai>=0.7.2
+python-dotenv>=1.0
+PyPDF2>=3.0.0
+sqlalchemy>=2.0
+pandas>=2.0
+numpy>=1.24
+tqdm>=4.0
